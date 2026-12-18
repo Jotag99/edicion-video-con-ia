@@ -1,0 +1,31 @@
+# Lo tuyo: no se sube y una actualización no lo toca.
+/videos/
+/marca/
+/referencias/
+/estilos/
+/biblioteca/
+/modelos/
+/trabajo-temporal/
+/entregas/
+/aprendizajes.md
+/maquina.config.json
+/instalacion.md
+/.claude/
+/.impeccable/
+
+# Lo que se instala o se genera.
+/remotion/node_modules/
+/remotion/out/
+/remotion/package-lock.json
+/remotion/public/media/*
+!/remotion/public/media/ejemplo-largo/
+!/remotion/public/media/ejemplo-corto/
+
+# El código de cada video tuyo (remotion/src/<tu-video>/).
+/remotion/src/*
+!/remotion/src/index.jsx
+!/remotion/src/sistema/
+!/remotion/src/ejemplo-largo/
+!/remotion/src/ejemplo-corto/
+__pycache__/
+.DS_Store

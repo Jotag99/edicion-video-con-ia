@@ -1,0 +1,9 @@
+{
+  "modo_presentador": "grabacion_propia",
+  "presupuesto_creditos_por_video": 150,
+  "tiktok": { "mode": "UPLOAD_TO_DRAFT" },
+  "duracion_objetivo_s": [45, 60],
+  "formato": "9:16",
+  "idioma": "es",
+  "modelos": { "imagen": "gpt_image_2_6", "broll": "magi_2", "broll_prueba": "wan3_0" }
+}

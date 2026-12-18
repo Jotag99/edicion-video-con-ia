@@ -1,0 +1,21 @@
+{
+  "estado": "plantilla vacía: llénala con el skill marca-jotagrowth",
+  "fuente": "PENDIENTE",
+  "colores": {
+    "fondo_oscuro": "PENDIENTE",
+    "fondo_claro": "PENDIENTE",
+    "texto_sobre_oscuro": "PENDIENTE",
+    "texto_sobre_claro": "PENDIENTE",
+    "acento": "PENDIENTE"
+  },
+  "tipografias": {
+    "display": { "familia": "PENDIENTE", "archivo": "PENDIENTE", "uso": "titulares" },
+    "sistema": { "familia": "PENDIENTE", "uso": "subtítulos y etiquetas" }
+  },
+  "logo": { "claro": "PENDIENTE", "oscuro": "PENDIENTE", "media_id": "PENDIENTE" },
+  "subtitulos": { "palabras_por_corte": 3, "posicion": "PENDIENTE", "estilo": "PENDIENTE" },
+  "fondo": "PENDIENTE",
+  "movimiento": "PENDIENTE",
+  "musica": "PENDIENTE",
+  "tono": { "voz": "PENDIENTE", "si": [], "no": [] }
+}
