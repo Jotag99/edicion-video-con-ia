@@ -2,7 +2,7 @@
 
 Una carpeta que convierte a tu agente (Claude Code u otro que lea archivos y ejecute comandos) en tu editor de video. Tú grabas y revisas; él recorta, planea, edita y corrige. Trae un panel de video donde ves cada paso y dejas tus correcciones con el ratón, las instrucciones que sigue el agente y un sistema de gráficos hecho con Remotion.
 
-Es el sistema con el que se editan los videos de Jotagrowth, tal cual, sin su marca.
+Es el sistema con el que se editan los videos de Jotagrowth, tal cual. Arranca con su aspecto (sus colores y su logo) y le pones tu marca cuando quieras.
 
 ## Instalarlo
 
@@ -18,7 +18,7 @@ Instala en esta carpeta el sistema de edición de video de https://github.com/Jo
 Qué esperar:
 
 - **La instalación** tarda entre 15 y 30 minutos, según tu conexión. Ocupa cerca de 1,5 GB en tu disco: el modelo que transcribe tu voz (574 MB) y Remotion con el navegador que usa para renderizar (cerca de 1 GB).
-- **Después te hace cuatro preguntas** (tu nombre, tu marca, a quién le hablas y cómo se ve tu marca) y deja todo a tu nombre.
+- **Después te hace cuatro preguntas** (tu nombre, tu marca, a quién le hablas y si empiezas con el aspecto de Jotagrowth o con el tuyo) y deja todo a tu nombre.
 - **Al final te acompaña en tu primer video,** uno corto de práctica, por los cuatro pasos del panel. Ten a mano una grabación de uno a tres minutos hablando a cámara, o grábala cuando te la pida.
 
 Si cierras la sesión a medias, abre otra en la misma carpeta y dile «sigue con la instalación»: lleva la cuenta en un archivo y retoma donde iba.
@@ -50,6 +50,16 @@ Abres el panel en tu navegador (http://localhost:4747) y cada video pasa por cua
 4. **Video final.** La entrega y la limpieza de lo que pesa.
 
 En cada paso tus notas se juntan en un solo prompt: lo copias con un botón y se lo pegas a tu agente. Cuando estás conforme, das el paso por listo y él sigue con el siguiente.
+
+## Ponerle tu marca
+
+Viene con la de Jotagrowth para que tu primer video salga bien sin decidir nada. Cuando quieras la tuya, dile a tu agente:
+
+```text
+Cambia la marca del sistema a la mía, como dice la parte 2 de INSTALAR.md.
+```
+
+Te pregunta colores, tipografía y logo, y los pone en tu perfil de marca, en el panel y en los gráficos.
 
 ## Actualizarlo
 

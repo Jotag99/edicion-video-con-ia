@@ -12,7 +12,7 @@ import {pista, INTER, MONO, PIXEL, GROTESCA, TITULAR, Logo, Icono} from './apoyo
 
 export {INTER, MONO, PIXEL, Logo, Icono, pista};
 export const FPS = 30;
-export const K = {fondo: '#0a0a0d', tarjeta: '#111116', linea: 'rgba(255,255,255,0.14)', gris: 'rgba(255,255,255,0.56)', tenue: 'rgba(255,255,255,0.26)', blanco: '#fff', acento: '#f5b83d', rojo: '#ff5a52', crema: '#f2f0ea'};
+export const K = {fondo: '#0a0a0d', tarjeta: '#111116', linea: 'rgba(255,255,255,0.14)', gris: 'rgba(255,255,255,0.56)', tenue: 'rgba(255,255,255,0.26)', blanco: '#fff', acento: '#4d8fff', rojo: '#ff5a52', crema: '#f2f0ea'};
 const ACENTO_RGB = [1, 3, 5].map((i) => parseInt(K.acento.slice(i, i + 2), 16)).join(',');
 export const PANEL = {x: 96, y: 96, w: 1150, h: 888};
 const TARJETA = {x: 1318, y: 96, w: 506, h: 888, r: 30};
@@ -111,7 +111,7 @@ export const PantallaTitulo = ({f, modos, kicker, titulo, items, cam, entra: des
       <div style={{position: 'absolute', inset: 0, transformStyle: 'preserve-3d', transform: `translateZ(${(1 - v) * (sale ? 520 : -640)}px) rotateY(${c.ry}deg) rotateX(${2.2 - c.ry * 0.12}deg)`}}>
         <div style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, transformStyle: 'preserve-3d', transformOrigin: '0 0', transform: `translate(960px, 540px) scale(${c.s}) translate(${-c.x}px, ${-c.y}px)`}}>
           <div style={{position: 'absolute', left: 0, right: 0, top: 58, textAlign: 'center', ...rot(24, K.gris), letterSpacing: '0.32em', opacity: A.prog(f, (desde[0] || 0) - 4, 8, lin)}}>{kicker}</div>
-          <div style={{position: 'absolute', left: 0, right: 0, top: 96, textAlign: 'center', fontFamily: TITULAR, fontWeight: 400, fontSize: 204, lineHeight: 1, letterSpacing: '-0.014em', textTransform: 'uppercase', color: '#ffffff', textShadow: '0 0 2px #ffffff, 0 0 22px #ffffff88, 0 10px 30px rgba(0,0,0,0.5)', ...entra(f, desde[0] || 0, 12, 30)}}>{titulo}</div>
+          <div style={{position: 'absolute', left: 0, right: 0, top: 96, textAlign: 'center', fontFamily: TITULAR, fontWeight: 400, fontSize: 204, lineHeight: 1, letterSpacing: '-0.014em', textTransform: 'uppercase', color: '#f6efcf', textShadow: '0 0 2px #f6efcf, 0 0 22px #f6efcf88, 0 10px 30px rgba(0,0,0,0.5)', ...entra(f, desde[0] || 0, 12, 30)}}>{titulo}</div>
           {items.map((it, i) => {
             const d = desde[i + 1] === undefined ? (desde[0] || 0) + 6 + i * 5 : desde[i + 1], p = A.prog(f, d, 16), on = A.prog(f, it.enc, 14), col = it.color || K.acento;
             return (

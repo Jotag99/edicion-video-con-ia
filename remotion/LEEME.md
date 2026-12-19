@@ -2,7 +2,7 @@
 
 El sistema con el que se arma la parte gráfica de un video a partir de una grabación a cámara: la toma a cuadro completo con las frases clave escritas, y la misma toma encogiéndose para dejar sitio a un gráfico que se construye mientras se explica. Sirve para video largo (16:9) y para video corto (9:16).
 
-Es código, no instrucciones: cada video lo importa. Viene sin marca (tipografías de Google Fonts, un solo color de acento) para que le pongas la tuya.
+Es código, no instrucciones: cada video lo importa. Viene con el aspecto de Jotagrowth como punto de partida (su azul de acento y su crema, con tipografías de Google Fonts) y le pones el tuyo cuando quieras.
 
 ## Qué trae
 
@@ -84,7 +84,7 @@ La grabación tiene que ser vertical: `montaje.py` no reencuadra. `PantallaTitul
 
 ## Hacerlo tuyo
 
-- **Color:** `K` al principio de `src/sistema/bloques.jsx`. `acento` es el único color de marca; úsalo poco.
+- **Color:** `K` al principio de `src/sistema/bloques.jsx`. `acento` es el único color de marca (viene el azul de Jotagrowth); úsalo poco.
 - **Tipografías:** `src/sistema/apoyo.jsx`. Vienen cinco de Google Fonts; `TITULAR` es la de los títulos grandes. Para una tipografía propia, cárgala ahí con `@remotion/fonts` (se instala aparte) o con una regla `@font-face`.
 - **Iconos y logos:** un SVG en negro en `public/iconos/` se usa con `<Icono n="nombre" />`, que lo pinta en blanco (`IconoOscuro` lo deja en negro, para fondos claros); un logo en `public/logos/`, con `<Logo n="nombre" />`. Las interfaces y los logos de otras empresas se enseñan como son, sin teñirlos.
 - **El clip de relleno** se va solo: en cuanto pasas `montaje.py --video` de tu video, cada bloque carga tu grabación.

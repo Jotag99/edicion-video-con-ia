@@ -91,7 +91,7 @@ Crea los que falten. Si alguno ya existe, déjalo como está.
 
 - `aprendizajes.md`, con el título `# Aprendizajes` y una línea: «Las reglas que salen de mis correcciones. El agente lo lee antes de cada tarea.»
 - `maquina.config.json`, copia de `plantillas/maquina.config.json`.
-- `marca/brand.json`, copia de `plantillas/brand.json`.
+- `marca/`, con `brand.json`, `logo-cream.png` y `logo-dark.png` copiados de `plantillas/`. Es la marca de Jotagrowth, de donde viene el sistema: el punto de partida. En la parte 2 decide si empieza con ella o pone la suya.
 - `biblioteca/index.json`, con `{"formatos": {"largo": {"referencias": []}, "corto": {"referencias": []}}, "piezas": []}`. Es su catálogo de piezas y formatos: empieza vacío y se llena con cada video.
 - `videos/INDICE.md`, con el título `# Videos` y esta tabla vacía: `| Carpeta | Qué es | Editó | Estado | Dónde está el final |`.
 - `referencias/INDICE.md`, con el título `# Referencias` y esta tabla vacía: `| Carpeta | De quién es | Formato | Para qué |`.
@@ -120,14 +120,18 @@ El sistema viene de Jotagrowth y por eso sus textos hablan de «Juan» y de «Jo
 1. Cómo se llama.
 2. Cómo se llama su marca o su canal.
 3. A quién le habla y de qué.
-4. Cómo se ve su marca: colores, tipografía y logo, si los tiene. Si no tiene nada definido, proponle una base sobria (fondo oscuro, texto claro y un solo color de acento) y sigue: se puede cambiar después.
+4. Si empieza con el aspecto con el que viene el sistema o pone ya el suyo. Viene con el de Jotagrowth: fondo negro, texto crema, un azul como único acento y su logo en el panel. Enséñaselo (el panel ya abierto y `marca/brand.json`) y recomiéndale empezar así: el primer video sale antes y la marca se cambia cuando quiera, con una frase. Si prefiere la suya ya, pregúntale colores, tipografía y logo.
 
 Con eso:
 
 1. **Cambia «Juan» por su nombre y «Jotagrowth» por su marca** en los textos que lee ella o que lees tú: `AGENTS.md`, cada `skills/*/SKILL.md`, `panel/LEEME.md` y todos los archivos de `panel/app/`, comentarios incluidos (ahí están el título de la página, el nombre de la marca en la portada y la primera línea de cada prompt que ella te va a pegar). Cuida la concordancia si su nombre pide otro género.
 2. **No cambies nombres de archivos, de carpetas ni de skills.** `guion-jotagrowth` y `marca-jotagrowth` se siguen llamando así, también en el `name:` de su `SKILL.md`: las actualizaciones los buscan por ese nombre. Tampoco toques el código más allá de esos textos.
-3. **Su marca.** Llena `marca/brand.json` siguiendo la skill `marca-jotagrowth` (la lámina de muestra que pide esa skill hazla como una página HTML sencilla con sus colores y su tipografía, y ábresela; no gastes créditos en ella), y `skills/guion-jotagrowth/references/avatar.md` con lo que te dijo de su público. Si tiene logo, una versión clara (para fondo oscuro) va en `marca/logo-cream.png`: es el que enseña el panel arriba a la izquierda. Sin logo, el panel enseña el nombre de la marca en texto. Su color de acento va también en `K.acento`, al principio de `remotion/src/sistema/bloques.jsx`: es el que usan los gráficos de sus videos.
-4. **Comprueba** que el panel sigue abriendo y que no rompiste nada:
+3. **Su público.** Llena `skills/guion-jotagrowth/references/avatar.md` con lo que te dijo.
+4. **La marca.** Si empieza con la que viene, no toques `marca/` ni los colores: los gráficos y el panel ya salen así. Apunta en `aprendizajes.md` que el aspecto es el de partida y que se cambia cuando ella lo pida. Si pone la suya, ahora o más adelante («cambia la marca a la mía»), son tres sitios:
+   - `marca/brand.json`, siguiendo la skill `marca-jotagrowth`. La lámina de muestra que pide esa skill hazla como una página HTML sencilla con sus colores y su tipografía, y ábresela; no gastes créditos en ella.
+   - `marca/logo-cream.png`: su logo en versión clara, para fondo oscuro. Es el que enseña el panel arriba a la izquierda. Si no tiene logo, borra ese archivo y el panel enseña el nombre de la marca en texto.
+   - `K.acento`, al principio de `remotion/src/sistema/bloques.jsx`: su color de acento, el que usan los gráficos de sus videos.
+5. **Comprueba** que el panel sigue abriendo y que no rompiste nada:
 
 ```bash
 for f in panel/app/*.js; do node --check "$f" || echo "ROTO: $f"; done
@@ -139,7 +143,7 @@ grep -rnE "\bJuan\b|Jotagrowth" AGENTS.md skills/*/SKILL.md panel/LEEME.md panel
 
    El segundo no tiene que devolver nada (`jotagrowth` en minúsculas, el de los nombres de las skills, no cuenta y se queda).
 
-5. **Guarda la adaptación** para que una actualización no la pise. Solo si la carpeta tiene `.git`:
+6. **Guarda la adaptación** para que una actualización no la pise. Solo si la carpeta tiene `.git`:
 
 ```bash
 git add -u && git -c user.name="<su nombre>" -c user.email="sin-correo@local" commit -m "Adaptado a <su nombre>"
@@ -228,7 +232,7 @@ Cada paso se marca al terminarlo, con lo que se comprobó. Los pasos están expl
 ## Parte 2 · A su nombre
 - [ ] Nombre, marca, público y aspecto
 - [ ] Textos cambiados y comprobados
-- [ ] `marca/brand.json` y avatar
+- [ ] Avatar, y la marca: la de partida o la suya
 - [ ] Adaptación guardada
 
 ## Parte 3 · Primer video
