@@ -4,7 +4,7 @@
   --fondo: #0a0a0d; --crema: #ebe6d3; --crema-2: rgba(235,230,211,.64); --crema-3: rgba(235,230,211,.38); --crema-4: rgba(235,230,211,.2);
   --linea: rgba(235,230,211,.1); --linea-2: rgba(235,230,211,.18); --vidrio: rgba(235,230,211,.045); --vidrio-2: rgba(235,230,211,.085);
   --azul: #0057ff; --azul-t: #4d8fff; --ambar: #f0a45a; --verde: #6fd3a0; --rojo: #ff7a6b;
-  --f-display: 'All Stars BV', 'Inter', sans-serif; --f-ui: 'Inter', system-ui, -apple-system, sans-serif;
+  --f-display: 'All Stars BV', 'Anton', 'Inter', sans-serif; --f-ui: 'Inter', system-ui, -apple-system, sans-serif;
   --f-mono: 'JetBrains Mono', ui-monospace, Menlo, monospace; --f-pixel: 'Silkscreen', var(--f-mono); --f-edit: 'Spectral', Georgia, serif;
   --sale: cubic-bezier(.2,.8,.2,1); --r: 18px; --barra: 66px;
   color-scheme: dark;

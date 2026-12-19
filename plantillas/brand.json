@@ -12,7 +12,7 @@
   "tipografias": {
     "display": {
       "familia": "All Stars BV",
-      "archivo": "no viene en el repositorio (licencia de redistribución sin confirmar); sin él, el panel usa Inter y los títulos de los gráficos, Anton",
+      "archivo": "no viene en el repositorio (licencia de redistribución sin confirmar); en su lugar, el panel y los títulos de los gráficos usan Anton, de Google Fonts",
       "uso": "titulares, siempre en mayúsculas, interlineado 0.81-0.86, tracking -0.014em"
     },
     "editorial": {
