@@ -2,6 +2,14 @@
 
 Qué trae cada versión, la más nueva arriba. Si una versión pide hacer algo después de actualizar, lo dice en «Después de actualizar».
 
+## 2026-12-20 · El estilo va primero
+
+- La instalación tiene una parte nueva, antes del primer video: tu estilo. Tu agente te pide de dos a cuatro videos cuya edición te guste, mira cómo están editados, te prepara clips de prueba con tu marca (los estilos de base del sistema y los que salen de tus referencias) y tú votas en la librería de estilos del panel. Lo que apruebas es con lo que edita; lo que rechazas no lo vuelve a proponer.
+- Se hace una vez. Después la librería crece con cada referencia que le pases y con lo nuevo que salga de cada video.
+- `AGENTS.md`: tu agente no empieza a editar un video si todavía no hay ningún estilo aprobado.
+
+**Después de actualizar,** si ya lo tenías instalado y nunca votaste estilos, dile a tu agente: «Haz la parte 3 de INSTALAR.md: mis referencias y mi librería de estilos». Tus videos ya hechos no cambian.
+
 ## 2026-12-19 · Arranca con la marca de Jotagrowth
 
 - El sistema viene con el aspecto de Jotagrowth como punto de partida: su azul y su crema en los gráficos, y su perfil de marca y sus dos logos en `plantillas/`. La instalación los copia a `marca/` y pregunta si empiezas así o pones ya tu marca.

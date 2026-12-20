@@ -9,15 +9,16 @@ Si tu agente lee otro archivo de instrucciones (`CLAUDE.md`, `GEMINI.md`), crea 
 1. Lee `aprendizajes.md` entero: son las reglas que salieron de las correcciones de Juan. Mandan sobre tu criterio y sobre lo que diga una skill. Si no existe, créalo vacío.
 2. Lee `marca/brand.json`: el perfil de marca (colores, tipografías, subtítulos, movimiento, tono).
 3. Abre la skill de la tarea en `skills/<nombre>/SKILL.md` y síguela paso a paso.
-4. Si existe `instalacion.md` con pasos sin marcar, la instalación o el primer video no han terminado: abre `INSTALAR.md` y sigue desde el primer paso sin marcar.
-5. Si la tarea es sobre un video que ya existe, lee antes su carpeta en `videos/`: `estado.json`, `direccion.md` y lo que Juan dejó en el panel (`panel/notas.json`: sus notas pendientes y qué pasos dio por listos).
+4. Si existe `instalacion.md` con pasos sin marcar, la instalación, el estilo o el primer video no han terminado: abre `INSTALAR.md` y sigue desde el primer paso sin marcar.
+5. Antes de editar un video tiene que haber un estilo aprobado. Si `estilos/libreria.json` no existe o ninguno de sus estilos está `vigente`, haz primero la parte 3 de `INSTALAR.md`: las referencias de Juan y su librería de estilos.
+6. Si la tarea es sobre un video que ya existe, lee antes su carpeta en `videos/`: `estado.json`, `direccion.md` y lo que Juan dejó en el panel (`panel/notas.json`: sus notas pendientes y qué pasos dio por listos).
 
 ## El mapa de la carpeta
 
 ```
 <tu proyecto>/
 ├── AGENTS.md             Este archivo: la entrada para cualquier agente.
-├── INSTALAR.md           La instalación, la adaptación a la persona y su primer video. instalacion.md lleva la cuenta de por dónde va.
+├── INSTALAR.md           La instalación, la adaptación a la persona, su estilo (referencias y librería de estilos) y su primer video. instalacion.md lleva la cuenta de por dónde va.
 ├── ACTUALIZAR.md         Cómo se trae una versión nueva del sistema sin tocar lo de Juan. CAMBIOS.md dice qué trae cada una.
 ├── aprendizajes.md       Las reglas que salen de las correcciones de Juan. Se crea con la primera.
 ├── maquina.config.json   Ajustes de los videos cortos. Sale de plantillas/.

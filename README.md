@@ -1,6 +1,6 @@
 # Sistema de edición de video con tu agente de IA
 
-Una carpeta que convierte a tu agente (Claude Code u otro que lea archivos y ejecute comandos) en tu editor de video. Tú grabas y revisas; él recorta, planea, edita y corrige. Trae un panel de video donde ves cada paso y dejas tus correcciones con el ratón, las instrucciones que sigue el agente y un sistema de gráficos hecho con Remotion.
+Una carpeta que convierte a tu agente (Claude Code u otro que lea archivos y ejecute comandos) en tu editor de video. Primero le enseñas qué edición te gusta; después tú grabas y revisas, y él recorta, planea, edita y corrige. Trae un panel de video donde ves cada paso y dejas tus correcciones con el ratón, las instrucciones que sigue el agente y un sistema de gráficos hecho con Remotion.
 
 Es el sistema con el que se editan los videos de Jotagrowth, tal cual. Arranca con su aspecto (sus colores y su logo) y le pones tu marca cuando quieras.
 
@@ -10,7 +10,7 @@ Es el sistema con el que se editan los videos de Jotagrowth, tal cual. Arranca c
 2. Pega este prompt:
 
 ```text
-Instala en esta carpeta el sistema de edición de video de https://github.com/Jotag99/edicion-video-con-ia. Descarga el repositorio directamente aquí, en la carpeta donde estamos, no en una subcarpeta. Después lee INSTALAR.md y síguelo de principio a fin: instala lo que falte, adáptalo a mí y acompáñame hasta terminar mi primer video.
+Instala en esta carpeta el sistema de edición de video de https://github.com/Jotag99/edicion-video-con-ia. Descarga el repositorio directamente aquí, en la carpeta donde estamos, no en una subcarpeta. Después lee INSTALAR.md y síguelo de principio a fin: instala lo que falte, adáptalo a mí, arma mi estilo de edición con mis referencias y acompáñame hasta terminar mi primer video.
 ```
 
 3. Contéstale lo que te pregunte. Va paso a paso y te pide permiso antes de instalar o descargar cualquier cosa.
@@ -19,7 +19,8 @@ Qué esperar:
 
 - **La instalación** tarda entre 15 y 30 minutos, según tu conexión. Ocupa cerca de 1,5 GB en tu disco: el modelo que transcribe tu voz (574 MB) y Remotion con el navegador que usa para renderizar (cerca de 1 GB).
 - **Después te hace cuatro preguntas** (tu nombre, tu marca, a quién le hablas y si empiezas con el aspecto de Jotagrowth o con el tuyo) y deja todo a tu nombre.
-- **Al final te acompaña en tu primer video,** uno corto de práctica, por los cuatro pasos del panel. Ten a mano una grabación de uno a tres minutos hablando a cámara, o grábala cuando te la pida.
+- **Antes de editar nada, arma tu estilo.** Te pide de dos a cuatro videos de otros creadores cuya edición te guste, mira cómo están editados y te prepara unos clips de prueba con tu marca. Tú votas en el panel cuáles te gustan, y de ahí sale el estilo de tus videos. Se hace una vez y lleva de 15 a 30 minutos; después lo amplías pasándole más referencias. Ten esos enlaces a mano.
+- **Al final te acompaña en tu primer video,** uno corto de práctica, por los cuatro pasos del panel y con el estilo que aprobaste. Ten a mano una grabación de uno a tres minutos hablando a cámara, o grábala cuando te la pida.
 
 Si cierras la sesión a medias, abre otra en la misma carpeta y dile «sigue con la instalación»: lleva la cuenta en un archivo y retoma donde iba.
 
@@ -42,7 +43,9 @@ Todo corre en tu computador. El video largo no necesita ninguna cuenta de pago. 
 
 ## Cómo se trabaja
 
-Abres el panel en tu navegador (http://localhost:4747) y cada video pasa por cuatro pasos:
+Abres el panel en tu navegador (http://localhost:4747). Lo primero, una sola vez, es tu **librería de estilos**: cada forma de editar con su clip, sacada de tus referencias y de lo que trae el sistema. Marcas lo que te gusta y lo que no, y tu agente edita solo con lo que aprobaste.
+
+Después, cada video pasa por cuatro pasos:
 
 1. **Recortes.** Ves tu grabación ya cortada: sin repeticiones, sin arranques en falso y sin muletillas. Cortas, recuperas o corriges con el ratón.
 2. **Storyboard.** Cada escena con su imagen, lo que dices y lo que se va a ver. Anotas lo que cambiarías.
@@ -75,7 +78,7 @@ Tus videos, tu marca, tus notas y tus aprendizajes no se tocan: están fuera de 
 
 ```
 AGENTS.md        Las instrucciones que lee tu agente antes de cada tarea
-INSTALAR.md      La instalación y el primer video, paso a paso (lo sigue tu agente)
+INSTALAR.md      La instalación, tu estilo y el primer video, paso a paso (lo sigue tu agente)
 ACTUALIZAR.md    Cómo se trae una versión nueva sin perder lo tuyo
 skills/          Los pasos de cada tarea: recortes, dirección, edición, revisión
 panel/           El panel de video
@@ -94,7 +97,7 @@ Las skills:
 
 ## Tres costumbres que ahorran disgustos
 
-1. Dale siempre un video de referencia antes de editar.
+1. Cuando veas un video cuya edición te guste, pásale el enlace: tu librería de estilos crece con cada referencia.
 2. Pide un tramo de prueba de 10 segundos antes del video entero.
 3. Cuando algo no te guste, dilo con detalle y pide que quede en `aprendizajes.md`. Así no se repite.
 

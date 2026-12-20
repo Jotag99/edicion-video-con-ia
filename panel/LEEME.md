@@ -111,7 +111,7 @@ Todo lo que borra se puede volver a generar desde la grabación y el código. Al
   "origen": "galería de estilos (2026-12)", "estado": "vigente" }
 ```
 
-Al terminar un video se añade aquí todo lo nuevo que salió de él, se haya usado o no: pieza, transición, layout o forma de editar. El clip (5 a 10 segundos, 720p) va en `estilos/clips/<id>.mp4`; `origen` dice de qué video salió y `usado: false` marca lo que se construyó y se quedó fuera. Juan lo verá en el panel como «sin opinar».
+Al terminar un video se añade aquí todo lo nuevo que salió de él, se haya usado o no: pieza, transición, layout o forma de editar. El clip (5 a 10 segundos; con 720p basta) va en `estilos/clips/<id>.mp4`. En su segundo 1,5 ya tiene que verse lo que enseña, porque ese es el cuadro de su tarjeta. Si se rehace, se guarda con otro nombre (`<id>-v2.mp4`) y se cambia `clip`: el navegador guarda una hora el que ya enseñó. En la entrada, `origen` dice de qué video salió y `usado: false` marca lo que se construyó y se quedó fuera. Juan lo verá en el panel como «sin opinar».
 
 Lo que Juan vota llega en `estilos/prompt-estilos.md`: lo que le gusta se anota como aprobado en `biblioteca/index.json` y `aprendizajes.md`; lo que no, se mueve a `_descartado/<fecha>/` y se marca `"estado": "descartado"` en la librería, con `clip` apuntando a su sitio nuevo: el panel lo sigue enseñando desde ahí, con la etiqueta «descartado».
 
