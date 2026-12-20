@@ -28,5 +28,6 @@
 !/remotion/src/sistema/
 !/remotion/src/ejemplo-largo/
 !/remotion/src/ejemplo-corto/
+!/remotion/src/ejemplo-titulo/
 __pycache__/
 .DS_Store

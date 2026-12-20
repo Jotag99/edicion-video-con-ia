@@ -180,7 +180,7 @@ Cuéntale, en tres líneas por referencia, qué vas a tomar y qué no. Si le gus
 
 ### 3. Los estilos de base
 
-Son las formas de editar con las que viene el sistema. Sácalas del bloque de ejemplo, que ya sale con la marca que eligió en la parte 2:
+Son las formas de editar con las que viene el sistema. Sácalas de los ejemplos, que ya salen con la marca que eligió en la parte 2:
 
 ```bash
 (cd remotion && npx remotion render src/ejemplo-largo/entrada-b1.jsx EjemploLargoB1 ../estilos/clips/B-1.mp4 --frames=0-225)
@@ -194,6 +194,10 @@ Son las formas de editar con las que viene el sistema. Sácalas del bloque de ej
 (cd remotion && npx remotion render src/ejemplo-largo/entrada-b1.jsx EjemploLargoB1 ../estilos/clips/B-3.mp4 --frames=465-675)
 ```
 
+```bash
+(cd remotion && npx remotion render src/ejemplo-titulo/entrada.jsx EjemploTitulo ../estilos/clips/B-4.mp4)
+```
+
 Y crea `estilos/libreria.json`:
 
 ```json
@@ -205,18 +209,19 @@ Y crea `estilos/libreria.json`:
   "estilos": [
     {"id": "B-1", "seccion": "base", "titulo": "Tú a cuadro completo con frases clave", "descripcion": "Tu toma ocupa toda la pantalla y las frases importantes se escriben mientras las dices, con la palabra clave resaltada.", "clip": "estilos/clips/B-1.mp4", "formato": "16:9", "origen": "viene con el sistema"},
     {"id": "B-2", "seccion": "base", "titulo": "Lado a lado con un gráfico que se arma", "descripcion": "Tu toma se encoge a un lado y al otro entra un gráfico: cada pieza aparece cuando dices su frase, y lo que falta se ve antes como hueco.", "clip": "estilos/clips/B-2.mp4", "formato": "16:9", "origen": "viene con el sistema"},
-    {"id": "B-3", "seccion": "base", "titulo": "La cámara se acerca a lo importante", "descripcion": "Dentro del gráfico la cámara se acerca a la pieza de la que hablas y la enciende; al terminar, tu toma vuelve a crecer a pantalla completa.", "clip": "estilos/clips/B-3.mp4", "formato": "16:9", "origen": "viene con el sistema"}
+    {"id": "B-3", "seccion": "base", "titulo": "La cámara se acerca a lo importante", "descripcion": "Dentro del gráfico la cámara se acerca a la pieza de la que hablas y la enciende; al terminar, tu toma vuelve a crecer a pantalla completa.", "clip": "estilos/clips/B-3.mp4", "formato": "16:9", "origen": "viene con el sistema"},
+    {"id": "B-4", "seccion": "base", "titulo": "Pantalla de capítulo con tres tarjetas", "descripcion": "Tu toma se desenfoca y se oscurece, y encima entra el título con las tres partes del video. La cámara se acerca a la que toca, que se enciende, y vuelves a pantalla completa. Abre el video y marca el inicio de cada parte.", "clip": "estilos/clips/B-4.mp4", "formato": "16:9", "origen": "viene con el sistema"}
   ]
 }
 ```
 
-Mira los tres antes de seguir (`ver-video` en modo revisión, con `--out trabajo-temporal/estilos/revision`). En los clips sale una silueta gris donde irá ella y no hay voz: las frases aparecen como si las estuviera diciendo. Díselo antes de enseñárselos, para que mire la edición y no la silueta.
+Mira los cuatro antes de seguir (`ver-video` en modo revisión, con `--out trabajo-temporal/estilos/revision`). En los clips sale una silueta gris donde irá ella y no hay voz: las frases aparecen como si las estuviera diciendo. Díselo antes de enseñárselos, para que mire la edición y no la silueta.
 
 ### 4. Los estilos de sus referencias
 
 De lo que anotaste como «se toma», elige lo que la base no tiene (otro ritmo de frases, otra forma de resaltar, un tipo de gráfico, otra manera de entrar) y haz un clip de prueba de cada cosa, con su marca. Como mucho tres en esta primera vuelta: es una librería pequeña para arrancar, no un catálogo.
 
-Antes de construir nada, mira si `remotion/src/sistema/bloques.jsx` ya lo tiene. `PantallaTitulo`, la pantalla de capítulo con tres tarjetas, no sale en los clips de base: si le gustan los títulos de sección, empieza por ahí.
+Antes de construir nada, mira si `remotion/src/sistema/bloques.jsx` ya lo tiene, y no repitas lo que ya enseñan los cuatro de base.
 
 Cada estilo lleva un id (`R-1`, `R-2`…) y su carpeta, `remotion/src/estilo-R1/`, al mismo nivel que `ejemplo-largo/` para que los `import '../sistema/…'` sigan valiendo:
 
@@ -252,7 +257,7 @@ Espera. No sigas con el paso 6 hasta que vuelva.
 Lee `estilos/prompt-estilos.md` y `estilos/opiniones.json` (los escribe el panel: no los edites) y aplícalos como dice «La librería de estilos» de `panel/LEEME.md`:
 
 - **Lo que le gusta:** `"estado": "vigente"` en su entrada de `estilos/libreria.json`, y anotado en `formatos.largo.aprobado_en_la_libreria` de `biblioteca/index.json`, así: `{"fecha": "AAAA-MM-DD", "id": "B-1", "titulo": "…", "nota": "…"}`.
-- **Lo que no le gusta:** su clip se mueve a `_descartado/<AAAA-MM-DD>/` y la entrada queda con `"estado": "descartado"` y `clip` apuntando al sitio nuevo. No se borra y no se vuelve a proponer. Ojo con los de base: salen de `remotion/src/ejemplo-largo/`, que es lo que copiarás para empezar su primer video. Lo que rechazó se quita de la copia.
+- **Lo que no le gusta:** su clip se mueve a `_descartado/<AAAA-MM-DD>/` y la entrada queda con `"estado": "descartado"` y `clip` apuntando al sitio nuevo. No se borra y no se vuelve a proponer. Ojo con los de base: B-1, B-2 y B-3 salen de `remotion/src/ejemplo-largo/`, que es lo que copiarás para empezar su primer video. Lo que rechazó se quita de la copia.
 - **Una nota que pide un cambio** («me gusta, pero más lento»): corrige el clip, renderízalo con otro nombre (`R-1-v2.mp4`, con `clip` al día en la librería, y borra el anterior) cuidando que en el segundo 1,5 siga viéndose lo que enseña. Queda `vigente` con el clip corregido. Dile por chat que lo mire otra vez, porque el panel no avisa de que hay una versión nueva; si no le convence, cambia su voto ahí mismo.
 - **En `aprendizajes.md`,** una sección «Mi estilo de edición» con la fecha: qué aprobó y qué rechazó, con su frase, y de cada referencia qué se toma y qué no. Es lo que vas a leer antes de editar cada video.
 
@@ -343,7 +348,7 @@ Cada paso se marca al terminarlo, con lo que se comprobó. Los pasos están expl
 ## Parte 3 · Su estilo
 - [ ] 1. Referencias pedidas (o ninguna, y dicho)
 - [ ] 2. Referencias medidas, con su estilo.md
-- [ ] 3. Estilos de base en la librería
+- [ ] 3. Los cuatro estilos de base en la librería
 - [ ] 4. Estilos de sus referencias
 - [ ] 5. Votos en el panel
 - [ ] 6. Votos aplicados: al menos un estilo aprobado

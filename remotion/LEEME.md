@@ -15,7 +15,8 @@ remotion/
 │   ├── sistema/apoyo.jsx       Tipografías, curvas de movimiento, logos e iconos, fondo y acabado
 │   ├── ejemplo-largo/          Un bloque de 23 s en 16:9 para copiar
 │   ├── ejemplo-corto/          Un bloque de 16 s en 9:16 para copiar
-│   └── index.jsx               Los dos ejemplos juntos, para verlos en el estudio
+│   ├── ejemplo-titulo/         La pantalla de capítulo con tres tarjetas, 9 s en 16:9
+│   └── index.jsx               Los tres ejemplos juntos, para verlos en el estudio
 └── public/
     ├── media/ejemplo-*/b1.mp4  Un clip de relleno donde irá tu grabación
     ├── iconos/                 Cinco iconos de línea (SVG)
@@ -49,6 +50,10 @@ npx remotion render src/ejemplo-largo/entrada-b1.jsx EjemploLargoB1 out/ejemplo-
 npx remotion render src/ejemplo-corto/entrada-b1.jsx EjemploCortoB1 out/ejemplo-corto.mp4
 ```
 
+```bash
+npx remotion render src/ejemplo-titulo/entrada.jsx EjemploTitulo out/ejemplo-titulo.mp4
+```
+
 `herramientas/largo/render_bloque.sh` hace lo mismo y además deja el audio a −14 LUFS.
 
 ## Cómo se arma un bloque
@@ -67,6 +72,7 @@ Lo que hay que entender de un `BloqueN.jsx`:
 
 - **Los gráficos se atan a frases, no a números de cuadro.** `T('la toma se encoge')` da el cuadro en que se empieza a decir esa frase, y `E('s02')` el principio y el final de una escena. Si la frase no está en la transcripción, falla y lo dice: así un cambio de recortes no desincroniza nada en silencio.
 - **`MODOS`** es la lista de cambios de encuadre: `solo` (la toma a cuadro completo) y `lado` (la toma junto al gráfico). La toma siempre se encoge o crece; no hay corte seco entre los dos.
+- **`titulo`** es el tercer encuadre, solo en horizontal: la toma sigue a cuadro completo, desenfocada y oscura, y encima va `PantallaTitulo`, la pantalla de capítulo con tres tarjetas. Sirve para abrir con el mapa de lo que viene y para volver a él al empezar cada parte, con una tarjeta más encendida. `ejemplo-titulo/Titulo.jsx` es el ejemplo.
 - **`Frases`** escribe las frases clave sobre la toma mientras se dicen, con lo importante en negrita (`*así*`).
 - **`Panel` y `Escena`** son el escenario del gráfico: un lienzo con cámara propia. `cam` es la lista de posiciones de la cámara; se acerca a lo que se está explicando.
 - **Piezas:** `Trazo` (una línea que se dibuja), `Punto`, `Etiqueta`, `Ficha`, `Palomita`, `Flecha`, `Cursor`, `Viaja`, `IconoOscuro`, y los estilos de texto `tx`, `rot` y `num`. `entra` hace aparecer una pieza y `caja` la coloca.

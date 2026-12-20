@@ -5,6 +5,7 @@ Qué trae cada versión, la más nueva arriba. Si una versión pide hacer algo d
 ## 2026-12-20 · El estilo va primero
 
 - La instalación tiene una parte nueva, antes del primer video: tu estilo. Tu agente te pide de dos a cuatro videos cuya edición te guste, mira cómo están editados, te prepara clips de prueba con tu marca (los estilos de base del sistema y los que salen de tus referencias) y tú votas en la librería de estilos del panel. Lo que apruebas es con lo que edita; lo que rechazas no lo vuelve a proponer.
+- Los estilos de base son cuatro: tú a cuadro completo con frases clave, lado a lado con un gráfico que se arma, la cámara que se acerca a lo importante y la pantalla de capítulo con tres tarjetas. Esta última trae ejemplo nuevo, `remotion/src/ejemplo-titulo/`.
 - Se hace una vez. Después la librería crece con cada referencia que le pases y con lo nuevo que salga de cada video.
 - `AGENTS.md`: tu agente no empieza a editar un video si todavía no hay ningún estilo aprobado.
 
